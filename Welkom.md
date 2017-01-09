@@ -1,4 +1,3 @@
-<h1>Welkom</h1>
 
 <p>Dit is de repository van Sciomino & Timebox. Sciomino is een kennismanagement product (marktplaats voor kennis) dat van 2010 tot 2016 actief is geweest. Timebox is een app voor het bijhouden van beschikbaarheid van flexwerkers die van 2014 tot 2016 als add-on op het sciomino platform is aangeboden.</p>
 
