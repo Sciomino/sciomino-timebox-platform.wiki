@@ -1,3 +1,4 @@
+<h1>Welkom</h1>
 
 <p>Dit is de repository van Sciomino & Timebox. Sciomino is een kennismanagement product (marktplaats voor kennis) dat van 2010 tot 2016 actief is geweest. Timebox is een app voor het bijhouden van beschikbaarheid van flexwerkers die van 2014 tot 2016 als add-on op het sciomino platform is aangeboden.</p>
 
@@ -128,7 +129,7 @@ crontabs aanzetten. In de file /var/www-virtual/sciomino/install/linux/crontab s
 <h2>Sciomino</h2>
 
 <p>Nu kun je browsen naar http://sciomino12/ en http://sciomino20/ om kennis te delen! Maak een account aan en enjoy.</p>
-<img src='sciomino2.0.png' border='1'>
+<img src='https://raw.githubusercontent.com/Sciomino/sciomino-timebox-platform/master/sciomino2.0.png' border='1'>
 
 <h2>Timebox</h2>
 <p>Heb je een user aangemaakt in Sciomino? Dan kun je ook Timebox gaan proberen. Dit vergt 1 install stapje nog.</p>
@@ -142,12 +143,12 @@ Mysql configureren. In de directory /var/www-virtual/sciomino/install/mysql/data
 </p>
 
 <p>Voor een preview van de app ga je naar http://timebox-app/. Dit is de webversie van de app. De hybride/appstore versie kan vanuit deze code gemaakt worden, die staat klaar in de map: /var/www-virtual/sciomino/timebox-app/APP/sciomino-timebox. Deze map kan in een cordova project gehangen worden.</p>
-<img src='timebox-app.png' border='1'>
+<img src='https://raw.githubusercontent.com/Sciomino/sciomino-timebox-platform/master/timebox-app.png' border='1'>
 
 <h2>Statistieken</h2>
 
 <p>Voor Sciomino statistieken of het Timebox dashboard ga je naar http://sciomino-graph/. Login met gebruikersnaam 'sciomino' en wachtwoord 'timebox'.</p>
-<img src='sciomino-graph.png' border='1'>
+<img src='https://raw.githubusercontent.com/Sciomino/sciomino-timebox-platform/master/sciomino-graph.png' border='1'>
 
 <h1>Zelf nog wat aanpassen?</h1>
 
